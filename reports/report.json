@@ -1,0 +1,94 @@
+{
+  "virustotal_mode": "sample",
+  "events": 39,
+  "unique_ips": 7,
+  "vt_matches": 7,
+  "dns_threshold": 5,
+  "risk_thresholds": [
+    20,
+    45,
+    75
+  ],
+  "threat_count": 6,
+  "threats": [
+    {
+      "ip": "192.0.2.10",
+      "dns_total": 10,
+      "dns_peak": 10,
+      "alerts": 3,
+      "vt_malicious": 5,
+      "risk_score": 100,
+      "risk_level": "Критический",
+      "actions": [
+        "Запись в журнал",
+        "Предупреждение в консоли",
+        "Имитация блокировки",
+        "Имитация уведомления Telegram"
+      ]
+    },
+    {
+      "ip": "192.0.2.20",
+      "dns_total": 6,
+      "dns_peak": 6,
+      "alerts": 2,
+      "vt_malicious": 4,
+      "risk_score": 70,
+      "risk_level": "Высокий",
+      "actions": [
+        "Запись в журнал",
+        "Предупреждение в консоли",
+        "Имитация уведомления Telegram"
+      ]
+    },
+    {
+      "ip": "192.0.2.30",
+      "dns_total": 5,
+      "dns_peak": 5,
+      "alerts": 1,
+      "vt_malicious": 1,
+      "risk_score": 33,
+      "risk_level": "Средний",
+      "actions": [
+        "Запись в журнал",
+        "Предупреждение в консоли"
+      ]
+    },
+    {
+      "ip": "192.0.2.60",
+      "dns_total": 1,
+      "dns_peak": 1,
+      "alerts": 0,
+      "vt_malicious": 3,
+      "risk_score": 24,
+      "risk_level": "Средний",
+      "actions": [
+        "Запись в журнал",
+        "Предупреждение в консоли"
+      ]
+    },
+    {
+      "ip": "192.0.2.40",
+      "dns_total": 9,
+      "dns_peak": 6,
+      "alerts": 0,
+      "vt_malicious": 0,
+      "risk_score": 18,
+      "risk_level": "Низкий",
+      "actions": [
+        "Запись в журнал"
+      ]
+    },
+    {
+      "ip": "192.0.2.50",
+      "dns_total": 0,
+      "dns_peak": 0,
+      "alerts": 1,
+      "vt_malicious": 0,
+      "risk_score": 10,
+      "risk_level": "Низкий",
+      "actions": [
+        "Запись в журнал"
+      ]
+    }
+  ]
+}

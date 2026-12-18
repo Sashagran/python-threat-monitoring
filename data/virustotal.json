@@ -1,0 +1,67 @@
+{
+  "data": [
+    {
+      "type": "ip_address",
+      "id": "192.0.2.10",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 5
+        }
+      }
+    },
+    {
+      "type": "ip_address",
+      "id": "192.0.2.20",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 4
+        }
+      }
+    },
+    {
+      "type": "ip_address",
+      "id": "192.0.2.30",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 1
+        }
+      }
+    },
+    {
+      "type": "ip_address",
+      "id": "192.0.2.40",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 0
+        }
+      }
+    },
+    {
+      "type": "ip_address",
+      "id": "192.0.2.50",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 0
+        }
+      }
+    },
+    {
+      "type": "ip_address",
+      "id": "192.0.2.60",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 3
+        }
+      }
+    },
+    {
+      "type": "ip_address",
+      "id": "31.139.65.245",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 0
+        }
+      }
+    }
+  ]
+}

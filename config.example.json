@@ -1,0 +1,11 @@
+{
+  "log_path": "data/eve.json",
+  "vt_sample": "data/virustotal.json",
+  "output_dir": "reports",
+  "dns_threshold": 5,
+  "risk_thresholds": [20, 45, 75],
+  "timeout": 8,
+  "vt_api_key": "",
+  "telegram_bot_token": "",
+  "telegram_chat_id": ""
+}

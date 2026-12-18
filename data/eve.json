@@ -1,0 +1,39 @@
+{"timestamp": "2026-12-01T09:00:01+00:00", "src_ip": "192.0.2.10", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 100, "rrname": "node0.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:02+00:00", "src_ip": "192.0.2.20", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 200, "rrname": "node0.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:03+00:00", "src_ip": "192.0.2.30", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 300, "rrname": "node0.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:04+00:00", "src_ip": "192.0.2.40", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 400, "rrname": "node0.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:05+00:00", "src_ip": "192.0.2.10", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 101, "rrname": "node1.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:05+00:00", "src_ip": "192.0.2.50", "dest_ip": "198.51.100.5", "event_type": "alert", "alert": {"signature": "DEMO repeated connection attempt", "severity": 2, "signature_id": 1000001}}
+{"timestamp": "2026-12-01T09:00:06+00:00", "src_ip": "192.0.2.20", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 201, "rrname": "node1.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:06+00:00", "src_ip": "192.0.2.60", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 600, "rrname": "node0.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:07+00:00", "src_ip": "192.0.2.30", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 301, "rrname": "node1.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:07+00:00", "src_ip": "31.139.65.245", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 700, "rrname": "node0.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:08+00:00", "src_ip": "192.0.2.40", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 401, "rrname": "node1.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:09+00:00", "src_ip": "192.0.2.10", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 102, "rrname": "node2.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:10+00:00", "src_ip": "192.0.2.20", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 202, "rrname": "node2.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:11+00:00", "src_ip": "192.0.2.30", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 302, "rrname": "node2.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:12+00:00", "src_ip": "192.0.2.40", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 402, "rrname": "node2.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:13+00:00", "src_ip": "192.0.2.10", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 103, "rrname": "node3.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:14+00:00", "src_ip": "192.0.2.20", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 203, "rrname": "node3.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:15+00:00", "src_ip": "192.0.2.30", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 303, "rrname": "node3.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:16+00:00", "src_ip": "192.0.2.40", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 403, "rrname": "node3.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:17+00:00", "src_ip": "192.0.2.10", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 104, "rrname": "node4.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:18+00:00", "src_ip": "192.0.2.20", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 204, "rrname": "node4.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:19+00:00", "src_ip": "192.0.2.30", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 304, "rrname": "node4.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:20+00:00", "src_ip": "192.0.2.40", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 404, "rrname": "node4.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:21+00:00", "src_ip": "192.0.2.10", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 105, "rrname": "node5.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:22+00:00", "src_ip": "192.0.2.20", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 205, "rrname": "node5.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:23+00:00", "src_ip": "192.0.2.30", "dest_ip": "198.51.100.5", "event_type": "alert", "alert": {"signature": "DEMO repeated connection attempt", "severity": 2, "signature_id": 1000001}}
+{"timestamp": "2026-12-01T09:00:24+00:00", "src_ip": "192.0.2.40", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 405, "rrname": "node5.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:25+00:00", "src_ip": "192.0.2.10", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 106, "rrname": "node6.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:26+00:00", "src_ip": "192.0.2.20", "dest_ip": "198.51.100.5", "event_type": "alert", "alert": {"signature": "DEMO repeated connection attempt", "severity": 2, "signature_id": 1000001}}
+{"timestamp": "2026-12-01T09:00:29+00:00", "src_ip": "192.0.2.10", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 107, "rrname": "node7.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:30+00:00", "src_ip": "192.0.2.20", "dest_ip": "198.51.100.5", "event_type": "alert", "alert": {"signature": "DEMO repeated connection attempt", "severity": 2, "signature_id": 1000001}}
+{"timestamp": "2026-12-01T09:00:33+00:00", "src_ip": "192.0.2.10", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 108, "rrname": "node8.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:37+00:00", "src_ip": "192.0.2.10", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 109, "rrname": "node9.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:00:41+00:00", "src_ip": "192.0.2.10", "dest_ip": "198.51.100.5", "event_type": "alert", "alert": {"signature": "DEMO repeated connection attempt", "severity": 2, "signature_id": 1000001}}
+{"timestamp": "2026-12-01T09:00:45+00:00", "src_ip": "192.0.2.10", "dest_ip": "198.51.100.5", "event_type": "alert", "alert": {"signature": "DEMO repeated connection attempt", "severity": 2, "signature_id": 1000001}}
+{"timestamp": "2026-12-01T09:00:49+00:00", "src_ip": "192.0.2.10", "dest_ip": "198.51.100.5", "event_type": "alert", "alert": {"signature": "DEMO repeated connection attempt", "severity": 2, "signature_id": 1000001}}
+{"timestamp": "2026-12-01T09:01:00+00:00", "src_ip": "192.0.2.40", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 100, "rrname": "node0.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:01:01+00:00", "src_ip": "192.0.2.40", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 100, "rrname": "node0.example.test", "rrtype": "A"}}
+{"timestamp": "2026-12-01T09:01:02+00:00", "src_ip": "192.0.2.40", "dest_ip": "198.51.100.5", "event_type": "dns", "dns": {"type": "query", "id": 100, "rrname": "node0.example.test", "rrtype": "A"}}
